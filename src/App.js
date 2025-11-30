@@ -1,7 +1,7 @@
 import React from "react";
 import { Mail, Phone, ExternalLink, Linkedin } from "lucide-react";
 import { motion } from "framer-motion";
-import LinkedinPic from "./assests/linkedinpic.jpg";
+import LinkedinPic from "./assests/linkedinpic.png";
 
 
 
@@ -29,14 +29,17 @@ export default function App() {
 
   const skills = [
     "Technical SEO",
-    "On‑Page Optimization",
+    "On‑Page SEO",
     "Off-Page SEO",
+     "Local SEO",
     "Keyword Research",
     "Site Audits",
     "GA4 / Search Console",
-    "Local SEO",
-    "Content Strategy",
     "Backlink Analysis",
+    "Google Ads Campaign Management",
+    "Meta (Facebook & Instagram) Ads Management",
+    "Social Media Marketing (SMM)",
+    
   ];
 
   return (
@@ -46,7 +49,7 @@ export default function App() {
         <header className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 border-b border-gray-600 pb-6">
           <div>
           <h1 className="text-5xl md:text-6xl font-extrabold font-sans bg-gradient-to-r from-pink-500 via-purple-500 to-indigo-400 bg-clip-text text-transparent tracking-tight">
-  Anjali Sharma
+  Arun Yadav
 </h1>
 
 
@@ -54,13 +57,13 @@ export default function App() {
               SEO Specialist | Strategy • Optimization • Growth
             </p>
             <div className="flex flex-wrap items-center gap-4 mt-4 text-sm">
-              <a href="mailto:anjalisha419@gmail.com" className="inline-flex items-center gap-2 hover:text-pink-400 transition">
-                <Mail size={16} /> anjalisha419@gmail.com
+              <a href="mailto: xtranzerarun74@gmail.com" className="inline-flex items-center gap-2 hover:text-pink-400 transition">
+                <Mail size={16} />  xtranzerarun74@gmail.com
               </a>
-              <a href="tel:+918595789517" className="inline-flex items-center gap-2 hover:text-pink-400 transition">
-                <Phone size={16} /> +91 8595789517
+              <a href="tel:+917428664298" className="inline-flex items-center gap-2 hover:text-pink-400 transition">
+                <Phone size={16} /> +917428664298
               </a>
-              <a href="https://www.linkedin.com/in/anjali-sharma-a17971283" className="inline-flex items-center gap-2 hover:text-pink-400 transition">
+              <a href="https://www.linkedin.com/in/arun-yadav-5180bb362/" className="inline-flex items-center gap-2 hover:text-pink-400 transition">
                 <Linkedin size={16} /> LinkedIn
               </a>
             </div>
@@ -89,15 +92,19 @@ export default function App() {
           <div className="md:flex md:items-center md:justify-between gap-10">
             <div>
               <h2 className="text-4xl md:text-5xl font-bold text-white">
-                Hello, I’m Anjali 👋
+                Hello, I’m Arun 👋
               </h2>
               <p className="mt-4 text-gray-200 max-w-xl text-lg leading-relaxed">
                 I help startups and brands skyrocket their organic reach through strategic SEO, keyword optimization, and smart content strategies.
               </p>
               <div className="mt-6 flex flex-wrap gap-4">
-                <a href="/Anjali_Sharma_Resume.pdf" className="px-6 py-3 bg-gradient-to-r from-pink-500 via-purple-500 to-indigo-500 text-white rounded-2xl font-medium shadow-xl hover:scale-105 transition transform">
-                  Download Resume
-                </a>
+                <a 
+  href={`${process.env.PUBLIC_URL}/Arun_Kumar.pdf`} 
+  download
+  className="px-6 py-3 bg-gradient-to-r from-pink-500 via-purple-500 to-indigo-500 text-white rounded-2xl font-medium shadow-xl hover:scale-105 transition transform">
+  Download Resume
+</a>
+
                 <a href="#contact" className="px-6 py-3 bg-gray-100 text-gray-900 rounded-2xl font-medium shadow-xl hover:bg-gray-200 transition">
                   Hire Me
                 </a>
@@ -107,7 +114,7 @@ export default function App() {
             <motion.div initial={{ scale: 0.9 }} animate={{ scale: 1 }} transition={{ duration: 0.6 }}>
   <img 
   src={LinkedinPic} 
-  alt="Anjali Sharma" 
+  alt="Arun Yadav" 
   className="w-48 h-48 rounded-full object-cover shadow-2xl"
 />
 
@@ -121,11 +128,14 @@ export default function App() {
           <div className="bg-gray-800 p-8 rounded-3xl shadow-2xl">
             <h3 className="text-2xl font-semibold text-white mb-4">Services</h3>
             <ul className="space-y-3 text-gray-300 text-lg leading-relaxed">
-              <li>✅ Complete SEO Audits & Implementation</li>
+              <li>✅ Website & SEO Audit</li>
               <li>✅ Local SEO Optimization & GMB Setup</li>
               <li>✅ Keyword & Competitor Research</li>
               <li>✅ On Page SEO, Technical SEO, and Off Page SEO</li>
               <li>✅ Analytics, Reporting & Strategy Building</li>
+              <li>✅Social Media Marketing (SMM)</li>
+              <li>✅Google & Meta Ads Management</li>
+              
             </ul>
           </div>
 
@@ -183,19 +193,49 @@ export default function App() {
             Have a project or want to improve your website’s organic growth? Drop a message!
           </p>
 
-          <form className="mt-6 space-y-4 max-w-lg" onSubmit={(e) => e.preventDefault()}>
-            <input type="text" placeholder="Your Name" className="w-full border border-gray-700 rounded-lg p-3 text-gray-100 bg-gray-800 placeholder-gray-400" />
-            <input type="email" placeholder="Your Email" className="w-full border border-gray-700 rounded-lg p-3 text-gray-100 bg-gray-800 placeholder-gray-400" />
-            <textarea rows={4} placeholder="Your Message" className="w-full border border-gray-700 rounded-lg p-3 text-gray-100 bg-gray-800 placeholder-gray-400" />
-            <button type="submit" className="px-6 py-3 bg-gradient-to-r from-pink-500 via-purple-500 to-indigo-500 text-white rounded-2xl font-medium shadow-xl hover:scale-105 transition transform">
-              Send Message
-            </button>
-          </form>
+          <form
+  action="https://formsubmit.co/xtranzerarun74@gmail.com"
+  method="POST"
+  className="mt-6 space-y-4 max-w-lg"
+>
+  <input
+    type="text"
+    name="name"
+    placeholder="Your Name"
+    className="w-full border border-gray-700 rounded-lg p-3 text-gray-100 bg-gray-800 placeholder-gray-400"
+    required
+  />
+  
+  <input
+    type="email"
+    name="email"
+    placeholder="Your Email"
+    className="w-full border border-gray-700 rounded-lg p-3 text-gray-100 bg-gray-800 placeholder-gray-400"
+    required
+  />
+  
+  <textarea
+    name="message"
+    rows={4}
+    placeholder="Your Message"
+    className="w-full border border-gray-700 rounded-lg p-3 text-gray-100 bg-gray-800 placeholder-gray-400"
+    required
+  />
+  
+   {/* Hidden input to redirect after submission */}
+  <input type="hidden" name="_next" value="https://Anjali-419.github.io/anjali-portfolio/thank-you.html" />
+  
+  <button type="submit"className="px-6 py-3 bg-gradient-to-r from-pink-500 via-purple-500 to-indigo-500 text-white rounded-2xl font-medium shadow-xl hover:scale-105 transition transform"
+  >
+    Send Message
+  </button>
+</form>
+
         </section>
 
         {/* Footer */}
         <footer className="mt-12 text-center text-sm text-gray-400">
-          © {new Date().getFullYear()} Anjali Sharma 
+          © {new Date().getFullYear()} Arun Yadav
         </footer>
       </div>
     </div>

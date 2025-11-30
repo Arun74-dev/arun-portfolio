@@ -2,7 +2,7 @@ import React from "react";
 import { Mail, Phone, ExternalLink, Linkedin } from "lucide-react";
 import { motion } from "framer-motion";
 
-export default function AnjaliPortfolio() {
+export default function ArunPortfolio() {
 
   const projects = [
     {
@@ -44,17 +44,17 @@ export default function AnjaliPortfolio() {
         <header className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 border-b border-gray-200 pb-6">
           <div>
             <h1 className="text-5xl font-extrabold bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-500 bg-clip-text text-transparent">
-              Anjali Sharma
+              Arun Yadav
             </h1>
             <p className="mt-1 text-lg text-gray-600">
               SEO Specialist | Strategy • Optimization • Growth
             </p>
             <div className="flex flex-wrap items-center gap-3 mt-4 text-sm">
-              <a href="mailto:anjalisha419@gmail.com" className="inline-flex items-center gap-2 hover:text-indigo-600">
-                <Mail size={16} /> anjalisha419@gmail.com 
+              <a href="mailto:xtranzer74@gmail.com" className="inline-flex items-center gap-2 hover:text-indigo-600">
+                <Mail size={16} /> xtranzerarun74@gmail.com 
               </a>
-              <a href="tel:+918595789517" className="inline-flex items-center gap-2 hover:text-indigo-600">
-                <Phone size={16} /> +91 8595789517 
+              <a href="tel:+917428664298" className="inline-flex items-center gap-2 hover:text-indigo-600">
+                <Phone size={16} /> +91 7428664298 
               </a>
               <a href="https://www.linkedin.com/in/anjali-sharma-a17971283" className="inline-flex items-center gap-2 hover:text-indigo-600">
                 <Linkedin size={16} /> LinkedIn

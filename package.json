@@ -1,9 +1,8 @@
 {
-  "name": "portfolio",
+  "name": "arun-portfolio",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://Anjali-419.github.io/anjali-portfolio",
-  
+  "homepage": "https://Arun74-dev.github.io/arun-portfolio",
   "dependencies": {
     "framer-motion": "^12.23.22",
     "gh-pages": "^6.3.0",
